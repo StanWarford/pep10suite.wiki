@@ -5,10 +5,10 @@ The Pep/10 computer is a 16-bit complex instruction set computer (CISC). It is d
 # Pep10Suite
 Pep10Suite is a suite of software for the Pep/10 virtual machine.
 It consists of four applications:
-* [Pep9](#pep10)
-* [Pep9CPU](#pep10cpu)
-* [Pep9Micro](#pep10micro)
-* [Pep9Term](#pep10term)
+* [Pep10](#pep10)
+* [Pep10CPU](#pep10cpu)
+* [Pep10Micro](#pep10micro)
+* [Pep10Term](#pep10term)
 
 ## Pep10
 Pep9 is a simulator allowing users to interact with the Pep/10 virtual machine at the assembly, operating system, and ISA levels.
